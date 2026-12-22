@@ -1,0 +1,10 @@
+{
+  "name": "friends",
+  "version": "0.2.0",
+  "description": "Claude Code and OpenAI Codex as two agents that check each other: ask Codex for a second opinion, run a Codex code review, or have both debate a question. Uses your existing Claude and ChatGPT sign-ins, no API keys.",
+  "author": {
+    "name": "Naila Seyidova"
+  },
+  "license": "MIT",
+  "keywords": ["codex", "openai", "second-opinion", "code-review", "multi-agent", "debate"]
+}

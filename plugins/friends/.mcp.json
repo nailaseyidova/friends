@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codex": {
+      "command": "${FRIENDS_PYTHON:-python3}",
+      "args": ["-B", "${CLAUDE_PLUGIN_ROOT}/lib/bridge_mcp.py", "--serve", "codex"]
+    }
+  }
+}

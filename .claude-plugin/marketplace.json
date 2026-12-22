@@ -1,0 +1,15 @@
+{
+  "name": "friends",
+  "description": "Claude Code and OpenAI Codex working together on the subscriptions you already have.",
+  "owner": {
+    "name": "Naila Seyidova"
+  },
+  "plugins": [
+    {
+      "name": "friends",
+      "description": "Ask OpenAI Codex for a second opinion, a code review or a two-agent debate from inside Claude Code. Runs Codex headlessly on your own ChatGPT sign-in; no API keys.",
+      "source": "./plugins/friends",
+      "category": "productivity"
+    }
+  ]
+}
